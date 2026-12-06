@@ -6,15 +6,11 @@
   const fallback = document.getElementById("enquiry-fallback");
   if (!form || !status) return;
   const button = form.querySelector('button[type="submit"]');
-  const note = form.querySelector(".enquiry-form__note");
   const openedAt = Date.now();
   let directReady = false;
   const setDeliveryMode = (ready) => {
     directReady = Boolean(ready);
     button.firstChild.textContent = directReady ? "Send enquiry " : "Prepare enquiry email ";
-    if (note) note.textContent = directReady
-      ? "Your details are sent privately to Corrie's enquiries inbox."
-      : "This opens your email application. Please press Send there to complete your enquiry.";
   };
   setDeliveryMode(false);
   fetch("/api/enquiry", { cache: "no-store", credentials: "same-origin" })
@@ -24,7 +20,7 @@
 
   function prepareEmail(payload) {
     const body = [
-      "Hello, please pass this enquiry to Corrie Piripi.",
+      "Hi Corrie,",
       "",
       "Name: " + payload.name,
       "Email: " + payload.email,
@@ -32,7 +28,7 @@
       "Interest: " + payload.interest,
       "Message: " + (payload.message || "(not provided)")
     ].join("\n");
-    const link = "mailto:david@americafirst.co.nz?subject=" +
+    const link = "mailto:corrie@piripiproperty.com?subject=" +
       encodeURIComponent("Piripi Property enquiry: " + payload.interest) +
       "&body=" + encodeURIComponent(body);
     if (fallback) { fallback.href = link; fallback.hidden = false; }

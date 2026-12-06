@@ -45,7 +45,7 @@ export async function onRequestPost({ request, env }) {
   const apiKey = typeof env.BREVO_API_KEY === "string" ? env.BREVO_API_KEY.trim() : "";
   if (!apiKey) return json({ ok: false, error: "Email delivery is not configured" }, 503);
   const destination = typeof env.ENQUIRY_TO_EMAIL === "string" && env.ENQUIRY_TO_EMAIL.trim()
-    ? env.ENQUIRY_TO_EMAIL.trim() : "david@americafirst.co.nz";
+    ? env.ENQUIRY_TO_EMAIL.trim() : "corrie@piripiproperty.com";
   const sender = typeof env.BREVO_FROM_EMAIL === "string" && env.BREVO_FROM_EMAIL.trim()
     ? env.BREVO_FROM_EMAIL.trim() : "david@grideater.com";
   if (!emailOk(destination) || !emailOk(sender)) return json({ ok: false, error: "Email delivery misconfigured" }, 503);

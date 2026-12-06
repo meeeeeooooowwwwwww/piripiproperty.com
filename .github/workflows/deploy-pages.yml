@@ -157,7 +157,7 @@ jobs:
             ! sed -n '/<header class="site-header">/,/<\/header>/p' "$page" | grep -Fq '/sitemap/'
           done
           grep -Fq 'href="tel:+64221748354"' public/index.html
-          grep -Fq 'src="/assets/enquiry-form.js?v=20261113-aligned-enquiry"' public/index.html
+          grep -Fq 'src="/assets/enquiry-form.js?v=20261207-corrie-enquiry"' public/index.html
           grep -Fq "connect-src 'self'" public/_headers
           ! grep -q 'href="tel:' public/sitemap/index.html
           ! grep -q 'href="mailto:' public/sitemap/index.html
