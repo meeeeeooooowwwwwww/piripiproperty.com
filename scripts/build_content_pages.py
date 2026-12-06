@@ -216,6 +216,7 @@ def render(page: dict) -> str:
       {render_link("/international/", "International", "site-footer__international")}
       {render_link("/privacy/", "Privacy", "site-footer__privacy")}
       {render_link("/sitemap/", "Sitemap", "site-footer__sitemap")}
+      <a href="https://www.instagram.com/corrie_piripi/" aria-label="Corrie Piripi on Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
       {render_link("https://americafirst.co.nz/", "Website by America First Limited")}
     </div>
   </div></footer>
