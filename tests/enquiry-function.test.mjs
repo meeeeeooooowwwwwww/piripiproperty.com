@@ -27,7 +27,7 @@ test("honeypot discards automation before accessing provider", async () => {
   const response = await onRequestPost({ request: req({...base, company_website: "spam.test"}), env: {} });
   assert.equal(response.status, 200);
 });
-test("valid inquiry routes privately to temporary owner inbox via Brevo", async () => {
+test("valid inquiry routes to Corrie's business address via Brevo", async () => {
   const originalFetch = globalThis.fetch;
   let sent;
   globalThis.fetch = async (_url, opts) => {
@@ -38,7 +38,7 @@ test("valid inquiry routes privately to temporary owner inbox via Brevo", async 
     const response = await onRequestPost({request:req(),env:{BREVO_API_KEY:"private-test-value"}});
     assert.equal(response.status, 200);
     assert.equal((await response.json()).ok, true);
-    assert.equal(sent.to[0].email,"david@americafirst.co.nz");
+    assert.equal(sent.to[0].email,"corrie@piripiproperty.com");
     assert.equal(sent.replyTo.email,base.email);
     assert.ok(sent.textContent.includes("Phone: +64 21 234 5678"));
   } finally { globalThis.fetch = originalFetch; }
