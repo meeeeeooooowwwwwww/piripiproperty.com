@@ -25,6 +25,8 @@ CHECKS = [
     ("/about/corrie-piripi/", "corrie-profile"),
     ("/contact/", "contact"),
     ("/sell/", "sell"),
+    ("/buy/", "buy"),
+    ("/news/", "news"),
     ("/international/", "international"),
 ]
 VIEWPORTS = [
@@ -80,6 +82,21 @@ async def run_browser(base_url: str) -> None:
                     if route in ("/about/", "/about/corrie-piripi/"):
                         if await page.locator('link[href*="family=Pinyon+Script"]').count() != 1:
                             ERRORS.append(f"{route} {viewport_name}: contact signature font link missing")
+                    if route in ("/buy/", "/sell/", "/about/", "/news/"):
+                        card = page.locator(".seo-cta")
+                        await card.wait_for()
+                        if width > 900:
+                            initial = await card.bounding_box()
+                            if not initial or initial["y"] > 220 or initial["y"] + initial["height"] > height:
+                                ERRORS.append(f"{route} {viewport_name}: enquiry not visible on first screen")
+                            await page.evaluate("window.scrollTo({top:500,behavior:'instant'})")
+                            await page.wait_for_timeout(100)
+                            sticky = await card.bounding_box()
+                            if not sticky or not (0 <= sticky["y"] <= 35):
+                                ERRORS.append(f"{route} {viewport_name}: enquiry not sticky after scroll")
+                            await page.evaluate("window.scrollTo({top:0,behavior:'instant'})")
+                        elif await card.evaluate("(el) => getComputedStyle(el).position") != "static":
+                            ERRORS.append(f"{route} {viewport_name}: mobile enquiry should not stick")
                     # DOM measurements: real computed CSS, not string-based assumptions.
                     data = await page.evaluate("""() => {
                       const img = document.querySelector('.home-proof__portrait img');

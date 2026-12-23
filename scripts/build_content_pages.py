@@ -161,6 +161,10 @@ def render(page: dict) -> str:
             f'<div class="profile-highlights__item"><span>{esc(item["label"])}</span><p>{esc(item["text"])}</p></div>'
             for item in page["highlights"]
         ) + '</div>'
+    early_cta = path in ("buy", "sell", "about", "news")
+    before_columns = "" if early_cta else intro_markup + highlights
+    column_intro = intro_markup + highlights if early_cta else ""
+    columns_class = "seo-columns seo-columns--early-cta" if early_cta else "seo-columns"
     page_class = (" seo-profile seo-about-landing" if path == "about" else
                   " seo-profile seo-corrie-profile" if path == "about/corrie-piripi" else
                   " seo-profile" if photo else "")
@@ -203,7 +207,7 @@ def render(page: dict) -> str:
   <link rel="shortcut icon" href="/favicon.ico?v=2">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
   <link rel="manifest" href="/site.webmanifest">
-{signature_head}  <link rel="stylesheet" href="/assets/site.css?v=20261117-editorial-about-v2">
+{signature_head}  <link rel="stylesheet" href="/assets/site.css?v=20261223-sticky-enquiry">
   <script src="/assets/site-nav.js?v=20261117-seo" defer></script>
 </head>
 <body class="inner-page seo-page seo-{esc(page["category"])}{page_class}">
@@ -212,10 +216,9 @@ def render(page: dict) -> str:
   <div class="seo-shell">
     <main id="main-content" class="seo-main">
       <div class="seo-breadcrumb" aria-label="Breadcrumbs">{crumb_html}</div>
-      {intro_markup}
-      {highlights}
-      <div class="seo-columns">
-        <article class="seo-content">{''.join(sections)}{related}</article>
+      {before_columns}
+      <div class="{columns_class}">
+        <article class="seo-content">{column_intro}{''.join(sections)}{related}</article>
         {lead}
       </div>
       <p class="seo-reviewed"><em>* General information reviewed {esc(page["lastReviewed"])}; check current official guidance. Specific legal, financial, tax or immigration advice should come from a qualified adviser.</em></p>

@@ -681,3 +681,19 @@ h1 strong {font-weight:600}
 .enquiry-card__disclosure[open] summary span {transform:rotate(45deg)}
 .enquiry-card__disclosure[open] form {margin-top:14px}
 @media(max-width:380px){.enquiry-card__choice{padding:10px 7px;font-size:.8rem}}
+
+/* Keep the property enquiry visible from the first screen on the key visitor journeys. */
+@media (min-width: 901px) {
+  .seo-page .seo-columns--early-cta {grid-template-columns:minmax(0,1fr) minmax(248px,285px);align-items:start}
+  .seo-columns--early-cta .seo-cta {position:sticky;top:22px;align-self:start;max-height:calc(100dvh - 44px);overflow:auto}
+  .seo-columns--early-cta .profile-hero {grid-template-columns:minmax(0,1fr) minmax(150px,.66fr);gap:clamp(18px,2vw,32px);padding:clamp(22px,2.4vw,36px)}
+  .seo-columns--early-cta .profile-hero .seo-intro h1 {font-size:clamp(2rem,3.1vw,3rem)}
+  .seo-columns--early-cta .profile-hero__portrait {min-height:250px}
+  .seo-columns--early-cta .news-card {grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+}
+@media (min-width:901px) and (max-width:1100px) {
+  .seo-columns--early-cta .profile-hero {grid-template-columns:minmax(0,1fr)}
+  .seo-columns--early-cta .profile-hero__portrait {max-width:270px;min-height:0}
+  .seo-columns--early-cta .profile-highlights {grid-template-columns:minmax(0,1fr)}
+  .seo-columns--early-cta .news-card {grid-template-columns:minmax(0,1fr)}
+}
