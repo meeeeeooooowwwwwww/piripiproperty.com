@@ -45,7 +45,7 @@ def nav(current: str) -> str:
         '<header class="site-header"><div class="site-header__inner"><div class="site-header__identity">'
         '<a class="site-header__brand" href="/" aria-label="Piripi and Sons Real Estate home">'
         '<img src="/assets/brand/mark-gold.svg" alt="" width="30" height="30">'
-        '<span>PIRIPI &amp; SONS<small>REAL ESTATE</small></span></a><div class="site-header__trust"><a href="https://publicregister.rea.govt.nz/licence/?licenceid=89872421-bd62-f111-a826-6045bdc2f158&amp;empid=" aria-label="Verify Corrie Piripi’s New Zealand Agent licence 20211438 on the Real Estate Authority public register"><span class="site-header__trust-check" aria-hidden="true">✓</span> NZ Licensed Agent <span class="site-header__trust-id">REA 20211438</span></a></div></div>'
+        '<span>PIRIPI &amp; SONS<small>REAL ESTATE</small></span></a><div class="site-header__trust"><a href="https://publicregister.rea.govt.nz/licence/?licenceid=89872421-bd62-f111-a826-6045bdc2f158&amp;empid=" target="_blank" rel="noopener noreferrer nofollow" aria-label="Verify Corrie Piripi’s New Zealand Agent licence 20211438 on the Real Estate Authority public register"><span class="site-header__trust-check" aria-hidden="true">✓</span> NZ Licensed Agent <span class="site-header__trust-id">REA 20211438</span></a></div></div>'
         '<button class="site-header__toggle" type="button" aria-controls="main-site-nav" '
         'aria-expanded="false" aria-label="Open navigation"><span class="site-header__toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span></button>'
         '<nav class="site-header__nav" id="main-site-nav" aria-label="Main navigation">'
@@ -222,7 +222,7 @@ def render(page: dict) -> str:
     </main>
   </div>
   <footer class="site-footer" aria-label="Site footer"><div class="site-footer__inner">
-    <span>&copy; 2026 Piripi &amp; Sons Real Estate</span><span class="site-footer__licence"><a href="https://publicregister.rea.govt.nz/licence/?licenceid=89872421-bd62-f111-a826-6045bdc2f158&amp;empid=">Corrie Piripi — licensed real estate agent under the REAA 2008 (REA licence 20211438)</a></span>
+    <span>&copy; 2026 Piripi &amp; Sons Real Estate</span><span class="site-footer__licence"><a href="https://publicregister.rea.govt.nz/licence/?licenceid=89872421-bd62-f111-a826-6045bdc2f158&amp;empid=" target="_blank" rel="noopener noreferrer nofollow">Corrie Piripi — licensed real estate agent under the REAA 2008 (REA licence 20211438)</a></span>
     <span class="site-footer__resources"><a href="https://www.rea.govt.nz/real-estate-professionals/obligations/the-code-of-conduct/">REA Code of Conduct</a> · <a href="https://www.settled.govt.nz/">Settled NZ property guidance</a></span><div class="site-footer__right">
       {render_link("/international/", "International", "site-footer__international")}
       {render_link("/privacy/", "Privacy", "site-footer__privacy")}
