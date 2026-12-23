@@ -663,3 +663,21 @@ h1 strong {font-weight:600}
 .news-card__copy h2 {font:400 clamp(1.3rem,2.1vw,1.8rem)/1.25 Georgia,serif;color:var(--ivory);margin:0 0 12px}
 .news-card__copy p {margin:0 0 10px;line-height:1.6;color:var(--silver)}
 @media(max-width:680px){.news-card{grid-template-columns:minmax(0,1fr);gap:14px}.news-card__image img{aspect-ratio:16 / 10}}
+
+/* A calm, action-first home enquiry panel. The full form remains available on demand. */
+.enquiry-card {display:flex;flex-direction:column;justify-content:center;gap:clamp(10px,1.3vw,17px)}
+.enquiry-card h2 {margin:0;font-size:clamp(1.7rem,2.45vw,2.45rem)}
+.enquiry-card .enquiry-card__intro {margin:0;max-width:35ch;font-size:clamp(.82rem,1vw,.94rem)}
+.enquiry-card__choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.enquiry-card__choice {display:flex;justify-content:space-between;align-items:center;gap:6px;padding:12px 10px;color:var(--gold-bright);border:1px solid rgba(216,168,73,.5);border-radius:4px;text-decoration:none;font-size:.9rem;font-weight:700}
+.enquiry-card__choice--primary {color:#15160f;background:var(--gold-bright);border-color:var(--gold-bright)}
+.enquiry-card__choice:hover,.enquiry-card__choice:focus-visible {outline:2px solid var(--gold);outline-offset:2px}
+.enquiry-card__contact {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:0;padding-top:12px}
+.enquiry-card__contact a {color:var(--ivory);font-size:.81rem;white-space:normal}
+.enquiry-card__contact a span {display:block;margin-top:4px;color:var(--silver);font-weight:400;font-size:.73rem}
+.enquiry-card__disclosure {border-top:1px solid rgba(199,203,208,.16);padding-top:11px}
+.enquiry-card__disclosure summary {display:flex;justify-content:space-between;gap:10px;cursor:pointer;color:var(--gold-bright);font-weight:650;font-size:.84rem;list-style:none}
+.enquiry-card__disclosure summary::-webkit-details-marker {display:none}
+.enquiry-card__disclosure[open] summary span {transform:rotate(45deg)}
+.enquiry-card__disclosure[open] form {margin-top:14px}
+@media(max-width:380px){.enquiry-card__choice{padding:10px 7px;font-size:.8rem}}

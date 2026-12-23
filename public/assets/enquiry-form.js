@@ -5,6 +5,21 @@
   const status = document.getElementById("enquiry-status");
   const fallback = document.getElementById("enquiry-fallback");
   if (!form || !status) return;
+  const disclosure = document.getElementById("enquiry-disclosure");
+  function openEnquiryFromLink() {
+    if (disclosure && location.hash === "#property-enquiry-form") {
+      disclosure.open = true;
+    }
+  }
+  openEnquiryFromLink();
+  window.addEventListener("hashchange", openEnquiryFromLink);
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest("a[href$='#property-enquiry-form']");
+    if (link && disclosure) {
+      const destination = new URL(link.href, location.href);
+      if (destination.origin === location.origin && destination.pathname === location.pathname) disclosure.open = true;
+    }
+  });
   const button = form.querySelector('button[type="submit"]');
   const openedAt = Date.now();
   let directReady = false;

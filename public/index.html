@@ -53,11 +53,18 @@
         <img src="/assets/piripi-and-sons-real-estate.jpg" alt="Piripi &amp; Sons Real Estate team photograph with gold company branding" width="1320" height="866" fetchpriority="high" decoding="async">
       </div>
       <aside class="enquiry-card" aria-labelledby="enquiry-heading">
-        <span class="enquiry-card__eyebrow">Your property journey</span>
-        <h2 id="enquiry-heading">Buying or selling a home?</h2>
-        <p class="enquiry-card__intro"><a href="/sell/">I’m selling</a> · <a href="/buy/">I’m buying</a><br> Talk with Corrie about your Christchurch or Canterbury property plans.</p>
-        <div class="enquiry-card__direct"><a href="tel:+64221748354">Call Corrie: +64 22 174 8354</a> · <a href="mailto:corrie@piripiproperty.com">Email Corrie</a></div>
-        <p class="enquiry-card__intro"><a href="https://publicregister.rea.govt.nz/licence/?licenceid=89872421-bd62-f111-a826-6045bdc2f158&amp;empid=" target="_blank" rel="noopener noreferrer nofollow">Corrie Piripi — licensed real estate agent under the REAA 2008 (REA licence 20211438)</a></p>
+        <h2 id="enquiry-heading">Buying or selling?</h2>
+        <p class="enquiry-card__intro">Talk to Corrie about your next move in Christchurch or Canterbury.</p>
+        <div class="enquiry-card__choices">
+          <a href="/sell/" class="enquiry-card__choice enquiry-card__choice--primary">I’m selling <span aria-hidden="true">↗</span></a>
+          <a href="/buy/" class="enquiry-card__choice">I’m buying <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="enquiry-card__direct enquiry-card__contact">
+          <a href="tel:+64221748354">Call Corrie <span>022 174 8354</span></a>
+          <a href="mailto:corrie@piripiproperty.com">Email Corrie <span>Send an email</span></a>
+        </div>
+        <details id="enquiry-disclosure" class="enquiry-card__disclosure">
+          <summary>Prefer to send a message? <span aria-hidden="true">+</span></summary>
         <form id="property-enquiry-form" class="enquiry-form" action="/api/enquiry" method="post">
           <div class="enquiry-form__pair">
             <div class="enquiry-form__field">
@@ -94,6 +101,7 @@
           <p id="enquiry-status" class="enquiry-form__status" role="status" aria-live="polite"></p>
           <a id="enquiry-fallback" class="enquiry-form__fallback" href="mailto:corrie@piripiproperty.com" hidden>Use your email app instead</a>
         </form>
+        </details>
       </aside>
     </div>
   </section>
