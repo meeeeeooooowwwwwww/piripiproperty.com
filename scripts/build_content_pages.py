@@ -212,7 +212,7 @@ def render(page: dict) -> str:
     </main>
   </div>
   <footer class="site-footer" aria-label="Site footer"><div class="site-footer__inner">
-    <span>&copy; 2026 Piripi &amp; Sons Real Estate</span>
+    <span>&copy; 2026 Piripi &amp; Sons Real Estate</span><span class="site-footer__licence"><a href="https://publicregister.rea.govt.nz/licence/?licenceid=89872421-bd62-f111-a826-6045bdc2f158&amp;empid=">Corrie Piripi — licensed real estate agent under the REAA 2008 (REA licence 20211438)</a></span>
     <div class="site-footer__right">
       {render_link("/international/", "International", "site-footer__international")}
       {render_link("/privacy/", "Privacy", "site-footer__privacy")}

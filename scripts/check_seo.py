@@ -124,7 +124,10 @@ def main():
                 if not any(e.get("@type") == "Person" for e in graph):
                     errors.append(f"{route}: missing Person schema")
             except Exception as exc: errors.append(f"{route}: malformed JSON-LD: {exc}")
-        if "licensed real estate agent" in body.lower():
+        verified_individual = '<a href="https://publicregister.rea.govt.nz/licence/?licenceid=89872421-bd62-f111-a826-6045bdc2f158&amp;empid=">Corrie Piripi — licensed real estate agent under the REAA 2008 (REA licence 20211438)</a>'
+        if verified_individual not in body:
+            errors.append(f"{route}: verified individual licence disclosure missing")
+        if "licensed real estate agent" in body.replace(verified_individual, "").lower():
             errors.append(f"{route}: unverified protected licence title")
         if canonical in seen_canonicals: errors.append(f"{route}: duplicate canonical")
         seen_canonicals.add(canonical)
