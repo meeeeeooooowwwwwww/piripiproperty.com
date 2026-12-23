@@ -716,3 +716,13 @@ h1 strong {font-weight:600}
 @media(max-width:480px){.site-footer__grid{grid-template-columns:minmax(0,1fr)}.site-footer__group:last-child{grid-column:auto}.site-footer__bottom{align-items:flex-start}.site-footer__right{gap:10px 16px}}
 /* An expanded footer must not clip the desktop contact page. */
 body.contact-page {height:auto;min-height:100dvh;overflow:visible}
+
+/* Decorative, local contact glyphs; text and link destinations stay accessible. */
+a[href^="tel:"]::before,
+a[href^="mailto:"]::before,
+a[href^="/cdn-cgi/l/email-protection"]::before {
+  content:"";display:inline-block;width:.95em;height:.95em;margin-right:.4em;
+  vertical-align:-.09em;background-repeat:no-repeat;background-position:center;background-size:contain
+}
+a[href^="tel:"]::before {background-image:url("/assets/icons/contact-phone.svg")}
+a[href^="mailto:"]::before,a[href^="/cdn-cgi/l/email-protection"]::before {background-image:url("/assets/icons/contact-email.svg")}
