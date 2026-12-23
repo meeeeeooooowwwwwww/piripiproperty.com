@@ -12,7 +12,7 @@ venv="$HOME/.local/share/piripi-release-deps/venv/bin/python"
 test -x "$venv"
 git archive --format=tar "$sha" | tar -xf - -C "$stage"
 cd "$stage"
-export PATH="$HOME/.local/opt/node-v24.22.3-linux-x64/bin:$PATH"
+export PATH="$(dirname "$venv"):$HOME/.local/opt/node-v24.22.3-linux-x64/bin:$PATH"
 export GITHUB_SHA="$sha"
 "$venv" scripts/build_content_pages.py
 "$venv" scripts/build_social_image.py
