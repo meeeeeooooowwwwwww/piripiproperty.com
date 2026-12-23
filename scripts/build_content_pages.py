@@ -48,7 +48,7 @@ def nav(current: str) -> str:
         '<button class="site-header__toggle" type="button" aria-controls="main-site-nav" '
         'aria-expanded="false" aria-label="Open navigation"><span class="site-header__toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span></button>'
         '<nav class="site-header__nav" id="main-site-nav" aria-label="Main navigation">'
-        + "".join(content) + "</nav></div></header>"
+        + "".join(content) + '</nav></div><div class="site-header__trust"><a href="https://publicregister.rea.govt.nz/licence/?licenceid=89872421-bd62-f111-a826-6045bdc2f158&amp;empid=" aria-label="Verify Corrie Piripi’s New Zealand Agent licence 20211438 on the Real Estate Authority public register"><span class="site-header__trust-check" aria-hidden="true">✓</span> NZ Licensed Agent <span class="site-header__trust-id">· REA 20211438</span></a></div></header>'
     )
 
 def breadcrumbs(page: dict) -> list[tuple[str, str]]:
@@ -213,7 +213,7 @@ def render(page: dict) -> str:
   </div>
   <footer class="site-footer" aria-label="Site footer"><div class="site-footer__inner">
     <span>&copy; 2026 Piripi &amp; Sons Real Estate</span><span class="site-footer__licence"><a href="https://publicregister.rea.govt.nz/licence/?licenceid=89872421-bd62-f111-a826-6045bdc2f158&amp;empid=">Corrie Piripi — licensed real estate agent under the REAA 2008 (REA licence 20211438)</a></span>
-    <div class="site-footer__right">
+    <span class="site-footer__resources"><a href="https://www.rea.govt.nz/real-estate-professionals/obligations/the-code-of-conduct/">REA Code of Conduct</a> · <a href="https://www.settled.govt.nz/">Settled NZ property guidance</a></span><div class="site-footer__right">
       {render_link("/international/", "International", "site-footer__international")}
       {render_link("/privacy/", "Privacy", "site-footer__privacy")}
       {render_link("/sitemap/", "Sitemap", "site-footer__sitemap")}

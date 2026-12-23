@@ -641,3 +641,13 @@ h1 strong {font-weight:600}
   .seo-about-landing .seo-content > .seo-section > p:first-of-type::first-letter,
   .seo-corrie-profile .seo-content > .seo-section > p:first-of-type::first-letter {font-size:2em}
 }
+
+
+/* Independent licence-register link, styled as Piripi's own trust indicator. */
+.site-header__trust {text-align:center;padding:3px 12px 6px;background:#0a100d;font-size:clamp(.66rem,.9vw,.78rem);line-height:1.35;color:var(--ivory);border-top:1px solid rgba(216,168,73,.12)}
+.site-header__trust a {color:var(--ivory);font-weight:650;text-decoration:none}
+.site-header__trust a:hover,.site-header__trust a:focus-visible {color:var(--gold-bright);text-decoration:underline}
+.site-header__trust-check {display:inline-block;margin-right:5px;color:#8ce0a6;font-weight:750}
+.site-header__trust-id {color:var(--silver);font-weight:500;white-space:nowrap}
+.site-footer__licence,.site-footer__resources {line-height:1.4}
+.site-footer__resources a {text-decoration:underline;text-underline-offset:2px}
