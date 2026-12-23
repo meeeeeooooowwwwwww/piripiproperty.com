@@ -149,9 +149,9 @@ jobs:
           grep -Fq 'class="site-header"' public/index.html
           grep -Fq 'class="site-header"' public/contact/index.html
           grep -Fq 'class="site-header"' public/sitemap/index.html
-          grep -Fq 'href="/assets/site.css?v=20261117-editorial-about-v2"' public/index.html
+          grep -Fq 'href="/assets/site.css?v=20261223-footer-navigation"' public/index.html
           grep -Fq 'class="inner-page contact-page"' public/contact/index.html
-          grep -Fq 'body.contact-page {height:100dvh;min-height:0;overflow:hidden}' public/assets/site.css
+          grep -Fq 'body.contact-page {height:auto;min-height:100dvh;overflow:visible}' public/assets/site.css
           for page in public/index.html public/contact/index.html public/sitemap/index.html; do
             grep -Fq 'class="site-footer__sitemap" href="/sitemap/"' "$page"
             ! sed -n '/<header class="site-header">/,/<\/header>/p' "$page" | grep -Fq '/sitemap/'
@@ -159,11 +159,16 @@ jobs:
           grep -Fq 'href="tel:+64221748354"' public/index.html
           grep -Fq 'src="/assets/enquiry-form.js?v=20261207-corrie-enquiry"' public/index.html
           grep -Fq "connect-src 'self'" public/_headers
-          ! grep -q 'href="tel:' public/sitemap/index.html
-          ! grep -q 'href="mailto:' public/sitemap/index.html
+          ! sed -n '/<main /,/<\/main>/p' public/sitemap/index.html | grep -q 'href="tel:'
+          ! sed -n '/<main /,/<\/main>/p' public/sitemap/index.html | grep -q 'href="mailto:'
           grep -q 'GTM-555PWRPR' public/index.html
           grep -q 'googletagmanager.com' public/_headers
           grep -q 'piripiproperty' wrangler.toml
+          for page in public/index.html public/contact/index.html public/sitemap/index.html public/buy/index.html public/sell/index.html public/about/index.html public/news/index.html; do
+            grep -Fq 'aria-label="Footer navigation"' "$page"
+            grep -Fq 'id="instagram-gradient"' "$page"
+            grep -Fq 'class="site-footer__licence"' "$page"
+          done
           python scripts/check_seo.py
           node --test tests/enquiry-function.test.mjs
           echo "Validated the isolated Piripi Property release."
