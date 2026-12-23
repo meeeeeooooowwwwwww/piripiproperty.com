@@ -32,9 +32,7 @@ def nav(current: str) -> str:
         ("/", "Home", ""),
         ("/sell/", "Sell", "sell"),
         ("/buy/", "Buy", "buy"),
-        ("/areas/christchurch/", "Areas", "areas"),
         ("/about/", "About", "about"),
-        ("/guides/", "Guides", "guides"),
         ("/contact/", "Contact", "contact"),
     ]
     content = []
@@ -124,17 +122,20 @@ def render(page: dict) -> str:
     lead = (f'<aside class="seo-cta" aria-labelledby="seo-cta-title">'
             f'<h2 id="seo-cta-title">{esc(cta["title"])}</h2>'
             f'<p>{esc(cta["text"])}</p>'
-            f'{render_link(cta["url"], cta["label"], "seo-cta-link")}</aside>')
+            f'{render_link(cta["url"], cta["label"], "seo-cta-link")}'
+            '<p><a href="tel:+64221748354">Call Corrie</a> · <a href="mailto:corrie@piripiproperty.com">Email Corrie</a></p></aside>')
     photo = page.get("portrait")
     profile = path in ("about/corrie-piripi", "about")
     if photo and (not photo.startswith("/assets/") or not photo.endswith(".webp")):
         raise ValueError("Invalid portrait asset: " + photo)
     if profile and not photo:
         raise ValueError("Portrait required for about/profile page")
+    quick_contact = ('<p><a href="tel:+64221748354">Call Corrie</a> · <a href="mailto:corrie@piripiproperty.com">Email Corrie</a></p>' if path in ("sell", "buy") else "")
     intro_markup = (f'<header class="seo-intro">'
                     f'<span class="eyebrow">{esc(page["kicker"])}</span>'
                     f'<h1>{esc(page["h1"])}</h1>'
                     f'<p class="intro">{esc(page["intro"])}</p>'
+                    f'{quick_contact}'
                     f'</header>')
     if photo:
         image = (f'<figure class="profile-hero__portrait">'

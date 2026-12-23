@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "site": "https://piripiproperty.com",
   "generatedBy": "scripts/build_content_pages.py",
-  "lastSourceReview": "2026-11-17",
+  "lastSourceReview": "2026-12-23",
   "pages": [
     {
       "path": "sell",
@@ -10,7 +10,7 @@
       "description": "Understand the steps of selling a house in Christchurch, from an evidence-based appraisal to marketing, agency agreements and settlement.",
       "kicker": "For homeowners",
       "h1": "Thinking about selling your house?",
-      "intro": "Selling property is a sequence of decisions, not just an advertisement. Explore the questions to ask, how an appraisal works and what to confirm before appointing a real estate professional.",
+      "intro": "Thinking of selling in Christchurch or Canterbury? Whether you are downsizing, selling an investment property or planning a family move, talk with Corrie about your property, your timeframe and your priorities. The information below helps you prepare for that conversation.",
       "sections": [
         {
           "heading": "Start by understanding your property's position",
@@ -25,6 +25,15 @@
               "url": "https://www.rea.govt.nz/real-estate-professionals/industry-guidance-and-information/listing-a-property/appraisals/"
             }
           ]
+        },
+        {
+          "heading": "Present your home at its best",
+          "paragraphs": [
+            "Before going to market, discuss the preparation that could help your property make a good first impression. Practical examples include garden and lawn care, exterior washing, window and carpet cleaning, interior cleaning, minor repairs, paint touch-ups, rubbish removal and decluttering.",
+            "Ask Corrie about property presentation options in the proposed selling packages. Eligible services, costs and payment arrangements must be confirmed before engagement."
+          ],
+          "bullets": [],
+          "refs": []
         },
         {
           "heading": "Compare selling methods and marketing plans",
@@ -78,16 +87,20 @@
         {
           "href": "/international/",
           "text": "Enquiring from overseas"
+        },
+        {
+          "href": "/areas/christchurch/",
+          "text": "Christchurch and Canterbury property conversations"
         }
       ],
       "cta": {
         "title": "Discuss a potential sale",
-        "text": "Share the broad property location and your questions. No obligation or price estimate is implied.",
+        "text": "Tell Corrie your property location, timeframe and priorities. A preliminary enquiry does not commit you to any service or price.",
         "url": "/#property-enquiry-form",
         "label": "Enquire about selling"
       },
       "category": "sellers",
-      "lastReviewed": "2026-11-17"
+      "lastReviewed": "2026-12-23"
     },
     {
       "path": "sell/property-appraisal",
@@ -95,7 +108,7 @@
       "description": "Learn what a written property appraisal involves in New Zealand and ask about an initial Christchurch property appraisal conversation.",
       "kicker": "Seller guide",
       "h1": "Property appraisals in Christchurch",
-      "intro": "A professional property appraisal is a reasoned assessment of an expected selling price at a particular time. It is not a guaranteed sale price or an automated valuation.",
+      "intro": "Every home and property decision is different, whether you are preparing to downsize, sell a family home or assess an investment property. A written appraisal should be grounded in comparable evidence and current conditions, rather than a general online estimate.",
       "sections": [
         {
           "heading": "What should a property appraisal include?",
@@ -164,12 +177,12 @@
       ],
       "cta": {
         "title": "Request an appraisal conversation",
-        "text": "Use the existing form to describe your property enquiry; a formal assessment is subject to confirmation.",
+        "text": "Tell Corrie about your location and plans. Any formal appraisal or representation must be confirmed separately.",
         "url": "/#property-enquiry-form",
         "label": "Start an appraisal enquiry"
       },
       "category": "sellers",
-      "lastReviewed": "2026-11-17"
+      "lastReviewed": "2026-12-23"
     },
     {
       "path": "buy",
@@ -177,7 +190,7 @@
       "description": "Straightforward guidance for New Zealand home buyers: finance, due diligence, sale agreements and questions to ask before making an offer.",
       "kicker": "For buyers",
       "h1": "Buying a home in New Zealand",
-      "intro": "Buying a home involves more than finding a property. Understanding finance, investigations, contracts and deadlines helps you make clearer decisions.",
+      "intro": "Looking to buy in Christchurch or Canterbury? Whether you are downsizing, moving into a family home or exploring a residential investment, talk with Corrie about your priorities and what comes next. Below are some questions to consider as you plan.",
       "sections": [
         {
           "heading": "Before you start",
@@ -241,26 +254,26 @@
       ],
       "cta": {
         "title": "Have a property question?",
-        "text": "Start with a general enquiry. Availability and appropriate services must be confirmed for your circumstances.",
+        "text": "Let Corrie know your broad location, goals and timeframe. Specific services and availability can be discussed.",
         "url": "/#property-enquiry-form",
         "label": "Ask a question"
       },
       "category": "buyers",
-      "lastReviewed": "2026-11-17"
+      "lastReviewed": "2026-12-23"
     },
     {
       "path": "areas/christchurch",
-      "title": "Christchurch Real Estate & Home Selling | Piripi & Sons",
-      "description": "Useful Christchurch-focused property selling guidance, appraisal questions and a way to contact Christchurch-based Corrie Piripi.",
+      "title": "Christchurch & Canterbury Residential Property | Piripi & Sons",
+      "description": "Explore residential property conversations in Christchurch and Canterbury, with an initial focus on Mount Pleasant, Sumner and Heathcote Valley.",
       "kicker": "Christchurch",
-      "h1": "Property conversations in Christchurch",
-      "intro": "Christchurch has a varied mix of homes, sections and neighbourhoods. A useful property discussion should consider the specific location and condition of the property, not just a city-wide average.",
+      "h1": "Residential property in Christchurch and Canterbury",
+      "intro": "Christchurch is home for the Piripi family, and Canterbury is the initial regional focus. For the launch, Corrie is particularly interested in property conversations with buyers and sellers in Mount Pleasant, Sumner and Heathcote Valley, including downsizers and residential investors.",
       "sections": [
         {
           "heading": "Start with the neighbourhood and property type",
           "paragraphs": [
             "A property on the edge of the central city may raise different questions from a hillside property, a new subdivision home or an older character house. Local context can include school zones, transport, surrounding development, flood information and property-specific restrictions.",
-            "These factors should be checked through authoritative sources and qualified professionals where relevant. We do not publish invented suburb prices or claim to cover every neighbourhood."
+            "Check the relevant property and local conditions carefully. The initial Christchurch focus includes Mount Pleasant, Sumner and Heathcote Valley; enquiries from elsewhere in Canterbury are welcome for a discussion about availability and requirements."
           ],
           "bullets": [],
           "refs": [
@@ -291,7 +304,7 @@
         {
           "heading": "Where Corrie is based",
           "paragraphs": [
-            "Corrie Piripi is Christchurch-based. Contact him with your broad location, proposed timeframe and the type of assistance you are looking for. The agency, licensed role and scope of representation must be verified before a formal engagement."
+            "Corrie Piripi is based in Christchurch. Whether you are selling, buying, downsizing or considering an investment property, contact him with your broad location, timeframe and priorities. The scope of services and appropriate licensed agency arrangements must be confirmed before engagement."
           ],
           "bullets": [],
           "refs": [
@@ -318,12 +331,12 @@
       ],
       "cta": {
         "title": "Start a Christchurch property enquiry",
-        "text": "Tell us your general location and what you would like to discuss.",
+        "text": "Tell Corrie where your property is located and what you hope to achieve.",
         "url": "/#property-enquiry-form",
         "label": "Contact Corrie"
       },
       "category": "areas",
-      "lastReviewed": "2026-11-17"
+      "lastReviewed": "2026-12-23"
     },
     {
       "path": "about",
@@ -331,12 +344,12 @@
       "description": "Meet Corrie Piripi and explore his property leadership, community work and Christchurch real estate background, with original sources and contact details.",
       "kicker": "The person behind the conversation",
       "h1": "Property expertise is built on people.",
-      "intro": "Get to know Corrie Piripi, the Christchurch-based professional behind the current Piripi & Sons property enquiries. His Australian career includes property-management leadership, real estate enterprise and documented support for community initiatives.",
+      "intro": "Piripi & Sons is a Christchurch family returning home after working in Australia. Corrie’s experience in property management, business leadership and community work informs his approach to local property conversations, where listening and understanding people’s circumstances come first.",
       "sections": [
         {
           "heading": "Meet Corrie Piripi",
           "paragraphs": [
-            "Corrie brings experience from Australian real estate, property-management operations and franchise business leadership to his Christchurch-based work. Rather than invent a portfolio of listings, we believe a useful introduction starts with the genuine career and community record behind the name.",
+            "Corrie’s Australian property-management and real estate business leadership experience is part of the family’s journey back to Christchurch. It brings a practical perspective to discussions about family homes, downsizing and residential investments.",
             "Explore Corrie's professional profile for documented examples of leadership at Just Property Management and later Coronis franchise work, with links to original reports."
           ],
           "bullets": [],
@@ -355,7 +368,7 @@
           "heading": "Community values in practice",
           "paragraphs": [
             "Earlier reporting documents Corrie's role in helping families affected by the Yarloop bushfires, and his public professional history describes youth mentoring and cultural/community work.",
-            "These experiences offer an introduction to the person behind the professional title, while keeping personal details private and any new biography claims subject to approval."
+            "The family’s return to Christchurch reflects the importance of community and belonging in the next chapter of their story."
           ],
           "bullets": [],
           "refs": [
@@ -409,7 +422,7 @@
         "label": "Contact Corrie"
       },
       "category": "about",
-      "lastReviewed": "2026-11-17",
+      "lastReviewed": "2026-12-23",
       "portrait": "/assets/corrie-piripi-professional.webp",
       "portraitAlt": "Corrie Piripi wearing a navy suit and tie, photographed against a charcoal studio background"
     },
@@ -419,7 +432,7 @@
       "description": "Independent reference-led reading on selling, appraisals, choosing a real estate professional, buying property and overseas enquiries in New Zealand.",
       "kicker": "Property knowledge",
       "h1": "New Zealand property guides",
-      "intro": "A growing collection of concise, practical information for people making property decisions. Articles link to relevant official New Zealand guidance and are reviewed when material rules change.",
+      "intro": "Practical property guides for Christchurch and Canterbury homeowners, buyers, downsizers and investors. These resources explain key questions to ask and point to independent New Zealand guidance.",
       "sections": [
         {
           "heading": "Selling your property",
@@ -494,7 +507,7 @@
         "label": "Contact Corrie"
       },
       "category": "guides",
-      "lastReviewed": "2026-11-17"
+      "lastReviewed": "2026-12-23"
     },
     {
       "path": "guides/choosing-a-real-estate-agent",
@@ -502,7 +515,7 @@
       "description": "A practical New Zealand checklist: verifying a real estate professional, comparing appraisals, commission and marketing plans.",
       "kicker": "Selling guide",
       "h1": "How to choose a real estate professional",
-      "intro": "Choosing who to work with can affect your selling experience. Compare the information and service proposed, rather than relying on claims or a single estimated sale price.",
+      "intro": "Choosing the right real estate professional matters whether you are selling a family home, downsizing or moving on from an investment. Compare the proposed service, communication, costs and evidence, not just the estimated sale price.",
       "sections": [
         {
           "heading": "Check the licence and who supervises the work",
@@ -579,7 +592,7 @@
         "label": "Contact Corrie"
       },
       "category": "guides",
-      "lastReviewed": "2026-11-17"
+      "lastReviewed": "2026-12-23"
     },
     {
       "path": "guides/selling-a-house",
@@ -587,13 +600,14 @@
       "description": "A concise NZ home-selling sequence: goals, appraisal, agency agreement, marketing, offers, legal review and settlement.",
       "kicker": "Selling guide",
       "h1": "Selling a house: the steps",
-      "intro": "The sequence varies by property and sale method, but a simple checklist helps sellers understand where professional advice and decisions are needed.",
+      "intro": "Moving on from a family home or deciding to sell an investment property can involve several important choices. This checklist helps Christchurch and Canterbury sellers start planning, preparing and seeking the right professional advice.",
       "sections": [
         {
           "heading": "1. Plan before you list",
           "paragraphs": [
             "Clarify your timeframe, any buying plans, expected costs and the role of your lawyer or conveyancer. Check whether the property has any known issues or information that needs professional explanation.",
-            "A property-specific written appraisal and realistic marketing discussion help you understand options."
+            "A property-specific written appraisal and realistic marketing discussion help you understand options.",
+            "Talk through any presentation work that may help your property, and confirm which services and costs are included before you agree to a selling package."
           ],
           "bullets": [],
           "refs": [
@@ -660,7 +674,7 @@
         "label": "Enquire about selling"
       },
       "category": "guides",
-      "lastReviewed": "2026-11-17"
+      "lastReviewed": "2026-12-23"
     },
     {
       "path": "guides/selling-costs",
@@ -668,7 +682,7 @@
       "description": "Understand New Zealand house-selling costs and questions to ask about real estate commission, advertising, legal work and GST.",
       "kicker": "Selling guide",
       "h1": "What does it cost to sell a house?",
-      "intro": "The total cost of selling can be more than the agent's commission. Confirm an itemised estimate and seek appropriate advice before signing any agreement.",
+      "intro": "A successful move starts with understanding the total cost, including commission, marketing and any property preparation. Whether you are selling to downsize or moving on from an investment property, request a clear itemised estimate before committing.",
       "sections": [
         {
           "heading": "Common cost categories",
@@ -692,7 +706,7 @@
           "heading": "What the agency must explain",
           "paragraphs": [
             "Before an agency agreement is signed, a prospective seller should receive a written appraisal, a clear commission estimate and explanation of proposed advertising expenses. Understand how cancellation, sole agency and pre-existing introductions could affect the outcome.",
-            "Do not rely on online example percentages as a quotation of Corrie's charges. His own pricing and supervising agency terms have not been published here."
+            "Ask Corrie about the proposed selling packages and presentation options, including what is eligible, how services are arranged and what costs you are responsible for. Confirm the written terms and GST treatment before engagement."
           ],
           "bullets": [],
           "refs": [
@@ -737,7 +751,7 @@
         "label": "Contact Corrie"
       },
       "category": "guides",
-      "lastReviewed": "2026-11-17"
+      "lastReviewed": "2026-12-23"
     },
     {
       "path": "guides/buying-a-home",
@@ -745,7 +759,7 @@
       "description": "What to prepare before buying a New Zealand home: finance, lawyer, inspection, title, LIM, contracts and overseas-buyer rules.",
       "kicker": "Buyer guide",
       "h1": "Buying a home: first steps",
-      "intro": "There is no one-size-fits-all property purchase checklist. These starting points help you ask the right questions of your lender, lawyer and property professionals.",
+      "intro": "Whether you are looking for a smaller home, a new family home or an investment property in Christchurch and Canterbury, these starting points help you ask the right questions of independent professionals.",
       "sections": [
         {
           "heading": "Confirm finance and your professional team",
@@ -810,7 +824,7 @@
         "label": "Contact Corrie"
       },
       "category": "guides",
-      "lastReviewed": "2026-11-17"
+      "lastReviewed": "2026-12-23"
     },
     {
       "path": "guides/selling-from-overseas",
@@ -818,7 +832,7 @@
       "description": "Living overseas and considering selling a NZ property? Practical starting questions on communications, agency agreements, legal help and remote coordination.",
       "kicker": "Overseas owners",
       "h1": "Selling New Zealand property while overseas",
-      "intro": "Being overseas does not mean you should skip the same careful checks that apply to a local sale. Early planning can reduce avoidable delays and confusion.",
+      "intro": "If you live overseas and own property in Christchurch, Canterbury or elsewhere in New Zealand, a well-organised discussion about timing, communication and local arrangements can help you plan your next move.",
       "sections": [
         {
           "heading": "Establish authority and a communication plan",
@@ -887,7 +901,7 @@
         "label": "Make a preliminary enquiry"
       },
       "category": "guides",
-      "lastReviewed": "2026-11-17"
+      "lastReviewed": "2026-12-23"
     },
     {
       "path": "privacy",
@@ -949,9 +963,9 @@
       "description": "Meet Corrie Piripi, a Christchurch real estate professional with Australian property management and franchise experience, and community involvement.",
       "kicker": "Meet Corrie Piripi",
       "h1": "Experience in property. Commitment to people.",
-      "intro": "Corrie Piripi brings a background in property management, real estate business leadership and community work to his Christchurch-based property conversations. His story reaches beyond transactions to the people and communities they affect.",
+      "intro": "Corrie’s professional and family journey has taken him from property-management and real estate business leadership in Australia back home to Christchurch. He values local community and practical conversations about residential property.",
       "category": "about",
-      "lastReviewed": "2026-11-17",
+      "lastReviewed": "2026-12-23",
       "sections": [
         {
           "heading": "A career shaped by property leadership",
@@ -990,7 +1004,7 @@
           "heading": "Community, youth and personal development",
           "paragraphs": [
             "Corrie's public professional profile describes involvement in youth mentoring, cultural advisory work and community education programmes in Australia. It lists earlier involvement with the Bunbury Youth Consortium and local schools.",
-            "The details of historical volunteer roles come from his own professional profile and remain subject to Corrie's approval of the final biography. We have intentionally avoided publishing private family details, religious roles and personal information unrelated to his work."
+            "His professional history also reflects a commitment to community involvement and education."
           ],
           "bullets": [],
           "refs": [
@@ -1005,7 +1019,7 @@
           "paragraphs": [
             "Corrie is now based in Christchurch. He has told us that his Australian real estate licence was transferred to a New Zealand licence under the Trans-Tasman recognition process. His exact licence class and supervising agency are being confirmed for the website.",
             "New Zealand's Real Estate Authority provides a public register for checking current licensing. The class matters because salespeople, branch managers and agents have different responsibilities under NZ law. Clients should always know which licensed agency they are engaging.",
-            "The next chapter of Piripi & Sons Real Estate's online presence is about clear property conversations, thoughtful advice within professional authority and practical contact across Christchurch, with wider opportunities considered case by case."
+            "Back in Christchurch, Corrie’s initial focus is on residential property conversations with buyers and sellers in Canterbury, especially downsizers and investors. Enquiries beyond the region can be discussed case by case."
           ],
           "bullets": [],
           "refs": [
