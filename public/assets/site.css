@@ -697,3 +697,22 @@ h1 strong {font-weight:600}
   .seo-columns--early-cta .profile-highlights {grid-template-columns:minmax(0,1fr)}
   .seo-columns--early-cta .news-card {grid-template-columns:minmax(0,1fr)}
 }
+
+/* A structured, compact footer: useful links, contact, and professional standards. */
+.site-footer .site-footer__inner {display:block;padding:clamp(23px,3vw,38px) 0 14px;font-size:.79rem;line-height:1.55}
+.site-footer__grid {display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:clamp(20px,4vw,56px);padding-bottom:24px}
+.site-footer__group {min-width:0}
+.site-footer__group h2 {margin:0 0 12px;font:650 .77rem/1.35 var(--type);letter-spacing:.1em;text-transform:uppercase;color:var(--gold-bright)}
+.site-footer__links {display:grid;gap:5px}
+.site-footer__grid > .site-footer__group:first-child .site-footer__links {grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px}
+.site-footer .site-footer__links a,.site-footer .site-footer__licence a {font-size:.79rem;color:var(--silver);opacity:1;overflow-wrap:anywhere;letter-spacing:normal}
+.site-footer .site-footer__links a:hover,.site-footer .site-footer__licence a:hover {color:var(--gold-bright)}
+.site-footer__licence {margin:0 0 10px}
+.site-footer__social {display:inline-flex;align-items:center;gap:8px;justify-self:start;margin-top:3px}
+.site-footer__social svg {flex:none}
+.site-footer__bottom {padding-top:14px;border-top:1px solid var(--hairline);display:flex;align-items:center;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;font-size:.7rem}
+.site-footer__bottom .site-footer__right {justify-content:flex-start}
+@media(max-width:850px){.site-footer__grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.site-footer__group:last-child{grid-column:1/-1}}
+@media(max-width:480px){.site-footer__grid{grid-template-columns:minmax(0,1fr)}.site-footer__group:last-child{grid-column:auto}.site-footer__bottom{align-items:flex-start}.site-footer__right{gap:10px 16px}}
+/* An expanded footer must not clip the desktop contact page. */
+body.contact-page {height:auto;min-height:100dvh;overflow:visible}
