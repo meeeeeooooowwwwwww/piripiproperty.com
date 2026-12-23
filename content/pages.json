@@ -1105,33 +1105,93 @@
       "intro": "From Australian property leadership to coming home to Christchurch, these are stories from Corrie Piripi’s professional journey. They show the experience and community values he brings to residential property conversations in Canterbury.",
       "sections": [
         {
-          "heading": "Helping families after the Yarloop bushfires — January 2016",
+          "heading": "Community support after the Yarloop bushfires",
           "paragraphs": [
-            "In January 2016, Australian industry publication Real Estate Business reported how Corrie, then chief executive of Bunbury-based Just Property Management, and his team organised accommodation with landlords for people whose homes had been destroyed by the Yarloop bushfire.",
-            "At least three families were helped to relocate, according to the report. The team also prioritised housing applications from people affected and arranged fundraising. That practical response speaks to the importance of people and community in Corrie’s work."
+            "January 2016 · Real Estate Business",
+            "While leading Just Property Management in Bunbury, Corrie and his team helped displaced families find housing after the Yarloop bushfire. The industry report describes practical support and fundraising."
           ],
           "bullets": [],
           "refs": [
             {
-              "label": "Read the original Real Estate Business report, 25 January 2016",
+              "label": "Read the full 2016 story",
               "url": "https://www.realestatebusiness.com.au/industry/15165-agency-uses-rent-roll-to-aid-bushfire-victims"
             }
-          ]
+          ],
+          "image": "/assets/news/yarloop-2016-nasa.jpg",
+          "imageAlt": "NASA satellite view of smoke from the Western Australian bushfires on 7 January 2016",
+          "imageCredit": "NASA / Jeff Schmaltz, LANCE/EOSDIS Rapid Response, 7 January 2016. Archival event image, not a photo of Corrie. Public domain.",
+          "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Australia_vir_2016007_lrg.jpg"
         },
         {
-          "heading": "Property business leadership — May 2022",
+          "heading": "Building a real estate business in Australia",
           "paragraphs": [
-            "A Coronis-sponsored feature published by Real Estate Business in May 2022 described Corrie establishing a franchise business in 2021. It discussed his return to Australian real estate and his work with investors and property-management arrangements.",
-            "His Australian leadership experience is part of his professional history; it is not a claim that the former franchise or employer is affiliated with Piripi & Sons in New Zealand."
+            "May 2022 · Coronis feature in Real Estate Business",
+            "Corrie started his own Coronis franchise business in 2021. The sponsored industry feature describes his experience working with property owners and investors."
           ],
           "bullets": [],
           "refs": [
             {
-              "label": "Read the Coronis feature, 17 May 2022",
+              "label": "Read the full 2022 feature",
               "url": "https://www.realestatebusiness.com.au/sales/23478-our-sales-franchises-are-gaining-multiple-income-streams-and-building-a-salable-asset-are-you"
             }
-          ]
+          ],
+          "image": "/assets/corrie-piripi-professional.webp",
+          "imageAlt": "Portrait of Corrie Piripi",
+          "imageCredit": "Corrie Piripi — current editorial portrait, not the original 2022 article photograph."
         },
+        {
+          "heading": "Australian residential sales, 2022–2024",
+          "paragraphs": [
+            "Historical sales records · REIWA",
+            "Nine Western Australian property records identify Corrie Piripi at Coronis WA. Explore the original sales records and property photographs, with a separate historical listing reference."
+          ],
+          "bullets": [],
+          "refs": [
+            {
+              "label": "View Australian sales and original property photos",
+              "url": "https://piripiproperty.com/news/australian-sales/"
+            }
+          ],
+          "image": "/assets/news/australian-sales.svg",
+          "imageAlt": "Graphic: nine sourced Australian sales records, 2022–2024",
+          "imageCredit": "Piripi & Sons editorial graphic, not a photograph of a property."
+        }
+      ],
+      "related": [
+        {
+          "href": "/about/corrie-piripi/",
+          "text": "Meet Corrie Piripi"
+        },
+        {
+          "href": "/sell/",
+          "text": "Selling your property"
+        },
+        {
+          "href": "/buy/",
+          "text": "Buying a home"
+        },
+        {
+          "href": "/contact/",
+          "text": "Contact Corrie"
+        }
+      ],
+      "cta": {
+        "title": "Talk with Corrie",
+        "text": "Buying or selling in Christchurch or Canterbury? Start with your property plans.",
+        "url": "/contact/",
+        "label": "Contact Corrie"
+      },
+      "category": "news",
+      "lastReviewed": "2026-12-23"
+    },
+    {
+      "path": "news/australian-sales",
+      "title": "Australian Residential Sales | Corrie Piripi | Piripi & Sons",
+      "description": "View selected Western Australian property sale records naming Corrie Piripi at Coronis WA, with original listing links and photographs.",
+      "kicker": "Documented Australian experience",
+      "h1": "Selected Australian property sales",
+      "intro": "Original public property records provide examples of Corrie’s Australian residential property experience between 2022 and 2024. They are historical records, not listings currently offered by Piripi & Sons.",
+      "sections": [
         {
           "heading": "Selected Western Australian property sales — 2022 to 2024",
           "paragraphs": [
@@ -1197,25 +1257,21 @@
       ],
       "related": [
         {
+          "href": "/news/",
+          "text": "Back to News and stories"
+        },
+        {
           "href": "/about/corrie-piripi/",
-          "text": "Meet Corrie Piripi"
+          "text": "Corrie’s professional profile"
         },
         {
           "href": "/sell/",
-          "text": "Selling your property"
-        },
-        {
-          "href": "/buy/",
-          "text": "Buying a home"
-        },
-        {
-          "href": "/contact/",
-          "text": "Contact Corrie"
+          "text": "Selling in Christchurch"
         }
       ],
       "cta": {
-        "title": "Talk with Corrie",
-        "text": "Buying or selling in Christchurch or Canterbury? Start with your property plans.",
+        "title": "Discuss your next move",
+        "text": "Talk with Corrie about your Christchurch or Canterbury property plans.",
         "url": "/contact/",
         "label": "Contact Corrie"
       },

@@ -59,6 +59,7 @@ def breadcrumbs(page: dict) -> list[tuple[str, str]]:
     elif path.startswith("guides/"): result.append(("Guides", "/guides/"))
     elif path.startswith("about/"): result.append(("About", "/about/"))
     elif path.startswith("areas/"): result.append(("Areas", "/areas/christchurch/"))
+    elif path.startswith("news/"): result.append(("News", "/news/"))
     if result[-1][1] != "/" + path + "/":
         result.append((page["h1"], "/" + path + "/"))
     return result
@@ -109,6 +110,14 @@ def render(page: dict) -> str:
             refs = ('<p class="source-note"><em>* Sources: ' +
                 " · ".join(render_link(ref["url"], ref["label"]) for ref in section["refs"]) +
                 '.</em></p>')
+        if path == "news" and section.get("image"):
+            img = section["image"]
+            if not img.startswith("/assets/"): raise ValueError("News image must be local and approved")
+            credit = esc(section.get("imageCredit", ""))
+            if section.get("imageCreditUrl"):
+                credit = render_link(section["imageCreditUrl"], section["imageCredit"])
+            sections.append(f'<article class="news-card" aria-labelledby="section-{i}"><figure class="news-card__image"><img src="{esc(img)}" alt="{esc(section.get("imageAlt", ""))}" loading="lazy" decoding="async"><figcaption>{credit}</figcaption></figure><div class="news-card__copy"><h2 id="section-{i}">{esc(section["heading"])}</h2>{paragraphs}{bullets}{refs}</div></article>')
+            continue
         sections.append(f'<section class="seo-section" aria-labelledby="section-{i}">'
                         f'<div class="seo-section__title"><span class="seo-section__index" aria-hidden="true">{i:02d}</span>'
                         f'<h2 id="section-{i}">{esc(section["heading"])}</h2></div>'
