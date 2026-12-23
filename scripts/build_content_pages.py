@@ -33,6 +33,7 @@ def nav(current: str) -> str:
         ("/sell/", "Sell", "sell"),
         ("/buy/", "Buy", "buy"),
         ("/about/", "About", "about"),
+        ("/news/", "News", "news"),
         ("/contact/", "Contact", "contact"),
     ]
     content = []

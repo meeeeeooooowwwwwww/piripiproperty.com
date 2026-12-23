@@ -426,6 +426,10 @@
         {
           "href": "/contact/",
           "text": "Contact Corrie"
+        },
+        {
+          "href": "/news/",
+          "text": "News and stories from Corrie’s career"
         }
       ],
       "cta": {
@@ -1063,6 +1067,10 @@
         {
           "href": "/contact/",
           "text": "Contact Corrie"
+        },
+        {
+          "href": "/news/",
+          "text": "News and stories from Corrie’s career"
         }
       ],
       "cta": {
@@ -1087,6 +1095,132 @@
           "text": "Yarloop bushfire relief and youth mentoring, documented in industry reporting"
         }
       ]
+    },
+    {
+      "path": "news",
+      "title": "News & Stories | Piripi & Sons Real Estate Christchurch",
+      "description": "Explore Corrie Piripi’s Australian real estate experience, documented Western Australian sales and community support after the Yarloop bushfires.",
+      "kicker": "News and stories",
+      "h1": "Australian experience. Christchurch roots.",
+      "intro": "From Australian property leadership to coming home to Christchurch, these are stories from Corrie Piripi’s professional journey. They show the experience and community values he brings to residential property conversations in Canterbury.",
+      "sections": [
+        {
+          "heading": "Helping families after the Yarloop bushfires — January 2016",
+          "paragraphs": [
+            "In January 2016, Australian industry publication Real Estate Business reported how Corrie, then chief executive of Bunbury-based Just Property Management, and his team organised accommodation with landlords for people whose homes had been destroyed by the Yarloop bushfire.",
+            "At least three families were helped to relocate, according to the report. The team also prioritised housing applications from people affected and arranged fundraising. That practical response speaks to the importance of people and community in Corrie’s work."
+          ],
+          "bullets": [],
+          "refs": [
+            {
+              "label": "Read the original Real Estate Business report, 25 January 2016",
+              "url": "https://www.realestatebusiness.com.au/industry/15165-agency-uses-rent-roll-to-aid-bushfire-victims"
+            }
+          ]
+        },
+        {
+          "heading": "Property business leadership — May 2022",
+          "paragraphs": [
+            "A Coronis-sponsored feature published by Real Estate Business in May 2022 described Corrie establishing a franchise business in 2021. It discussed his return to Australian real estate and his work with investors and property-management arrangements.",
+            "His Australian leadership experience is part of his professional history; it is not a claim that the former franchise or employer is affiliated with Piripi & Sons in New Zealand."
+          ],
+          "bullets": [],
+          "refs": [
+            {
+              "label": "Read the Coronis feature, 17 May 2022",
+              "url": "https://www.realestatebusiness.com.au/sales/23478-our-sales-franchises-are-gaining-multiple-income-streams-and-building-a-salable-asset-are-you"
+            }
+          ]
+        },
+        {
+          "heading": "Selected Western Australian property sales — 2022 to 2024",
+          "paragraphs": [
+            "The Real Estate Institute of Western Australia (REIWA) public property records name Corrie Piripi at Coronis WA in the following completed residential sales. These are selected historical Australian transactions, not current listings or a complete sales tally, and not evidence of New Zealand sales. Follow each listing reference for the original record."
+          ],
+          "bullets": [],
+          "refs": [
+            {
+              "label": "Jindalee — Marlinspike Boulevard (2022)",
+              "url": "https://reiwa.com.au/2-marlinspike-boulevard-jindalee-4595646/"
+            },
+            {
+              "label": "Jindalee — Reflection Boulevard (2022)",
+              "url": "https://reiwa.com.au/132-reflection-boulevard-jindalee-4556150/"
+            },
+            {
+              "label": "Ballajura — Glacier Gardens (2022)",
+              "url": "https://reiwa.com.au/6-glacier-gardens-ballajura-4534420/"
+            },
+            {
+              "label": "Ballajura — Dellwood Lane (2022)",
+              "url": "https://reiwa.com.au/6-dellwood-lane-ballajura-4637646/"
+            },
+            {
+              "label": "Southern River — Pekin Pass (2023)",
+              "url": "https://reiwa.com.au/11-pekin-pass-southern-river-4510023/"
+            },
+            {
+              "label": "Yanchep — Kardan Drive (2023)",
+              "url": "https://reiwa.com.au/18-kardan-drive-yanchep-4698122/"
+            },
+            {
+              "label": "Baldivis — Beckingham Parkway (2023)",
+              "url": "https://reiwa.com.au/53-beckingham-parkway-baldivis-4692227/"
+            },
+            {
+              "label": "Bentley — Manning Road (2024)",
+              "url": "https://reiwa.com.au/99-manning-road-bentley-4768395/"
+            },
+            {
+              "label": "Calista — Calista Avenue (2024)",
+              "url": "https://reiwa.com.au/68a-calista-ave-calista-4773712/"
+            }
+          ]
+        },
+        {
+          "heading": "Additional public career references",
+          "paragraphs": [
+            "Corrie’s public professional profile describes experience in property management, franchise development and community work in Australia. A separate historical Parkwood listing identifies Corrie in the marketing material and is marked sold; it is not included in the nine REIWA records above."
+          ],
+          "bullets": [],
+          "refs": [
+            {
+              "label": "Corrie’s professional profile (self-reported career history)",
+              "url": "https://au.linkedin.com/in/corrie-piripi-84a23124"
+            },
+            {
+              "label": "Parkwood — Ritson Way (2022), Homely historical listing",
+              "url": "https://www.homely.com.au/homes/32-ritson-way-parkwood-wa-6147/8583260"
+            }
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/about/corrie-piripi/",
+          "text": "Meet Corrie Piripi"
+        },
+        {
+          "href": "/sell/",
+          "text": "Selling your property"
+        },
+        {
+          "href": "/buy/",
+          "text": "Buying a home"
+        },
+        {
+          "href": "/contact/",
+          "text": "Contact Corrie"
+        }
+      ],
+      "cta": {
+        "title": "Talk with Corrie",
+        "text": "Buying or selling in Christchurch or Canterbury? Start with your property plans.",
+        "url": "/contact/",
+        "label": "Contact Corrie"
+      },
+      "category": "news",
+      "lastReviewed": "2026-12-23"
     }
   ]
 }
