@@ -643,12 +643,14 @@ h1 strong {font-weight:600}
 }
 
 
-/* Independent licence-register link, styled as Piripi's own trust indicator. */
-.site-header__trust {text-align:center;padding:3px 12px 6px;background:#0a100d;font-size:clamp(.66rem,.9vw,.78rem);line-height:1.35;color:var(--ivory);border-top:1px solid rgba(216,168,73,.12)}
-.site-header__trust a {color:var(--ivory);font-weight:650;text-decoration:none}
+/* Compact brand-adjacent licence verification badge. */
+.site-header__identity {display:flex;align-items:center;gap:clamp(8px,1.6vw,19px);min-width:0}
+.site-header__trust {flex:none;padding-left:clamp(7px,1.3vw,14px);border-left:1px solid rgba(216,168,73,.32);font-size:.60rem;line-height:1.28;white-space:nowrap;color:var(--ivory)}
+.site-header__trust a {display:block;color:var(--ivory);font-weight:650;text-decoration:none}
 .site-header__trust a:hover,.site-header__trust a:focus-visible {color:var(--gold-bright);text-decoration:underline}
-.site-header__trust-check {display:inline-block;margin-right:5px;color:#8ce0a6;font-weight:750}
-.site-header__trust-id {color:var(--silver);font-weight:500;white-space:nowrap}
+.site-header__trust-check {display:inline-block;margin-right:3px;color:#8ce0a6;font-weight:750}
+.site-header__trust-id {display:block;margin-left:11px;color:var(--silver);font-weight:500;font-size:.54rem}
+@media(max-width:420px){.site-header__identity{gap:6px}.site-header__trust{font-size:.50rem;padding-left:6px}.site-header__trust-id{font-size:.47rem;margin-left:8px}}
 .site-footer__licence,.site-footer__resources {line-height:1.4}
 .site-footer__resources a {text-decoration:underline;text-underline-offset:2px}
 
